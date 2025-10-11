@@ -1,0 +1,63 @@
+Linear result
+
+Prob(Omnibus):                  0.816   Jarque-Bera (JB):                0.431
+Skew:                          -0.147   Prob(JB):                        0.806
+Kurtosis:                       2.872   Cond. No.                         144.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Prob(Omnibus):                  0.816   Jarque-Bera (JB):                0.431
+Skew:                          -0.147   Prob(JB):                        0.806
+Kurtosis:                       2.872   Cond. No.                         144.
+==============================================================================
+
+Prob(Omnibus):                  0.816   Jarque-Bera (JB):                0.431
+Skew:                          -0.147   Prob(JB):                        0.806
+Kurtosis:                       2.872   Cond. No.                         144.
+Prob(Omnibus):                  0.816   Jarque-Bera (JB):                0.431
+Skew:                          -0.147   Prob(JB):                        0.806
+Kurtosis:                       2.872   Cond. No.                         144.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+
+
+Non Linear result
+
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+==============================================================================
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+Skew:                           0.119   Prob(JB):                        0.848
+Skew:                           0.119   Prob(JB):                        0.848
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+==============================================================================
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+Skew:                           0.119   Prob(JB):                        0.848
+Kurtosis:                       2.682   Cond. No.                         221.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
